@@ -23,3 +23,5 @@ Enter the Nix environment, then run:
 The unit tests compare against the hand-calculated table and cover invalid
 inputs, empty data, constant and missing scores, invariants, and immutability.
 The Testcraft test checks pipeline structure and built node output.
+
+This line was added to check that GitHub Actions runs.
